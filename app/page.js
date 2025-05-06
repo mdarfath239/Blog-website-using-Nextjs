@@ -36,9 +36,9 @@ export default function Home() {
       <section className="container px-4 py-10 mx-auto lg:h-128 lg:space-x-8 lg:flex lg:items-center">
         <div className="w-full text-center lg:text-left lg:w-1/2 lg:-mt-8">
           <h1 className="text-3xl leading-tight text-gray-800 dark:text-gray-200 md:text-4xl lg:max-w-xl">
-            Hi, I'm <span className="font-semibold">Mohammed Arfath</span>
+            Hi, I&#39;m <span className="font-semibold">Mohammed Arfath</span>
             <br />
-            <span className="inline-block">I'm a </span>{" "}
+            <span className="inline-block">I&#39;m a </span>{" "}
             <span className="font-semibold text-blue-600">
               <span ref={el}></span>
             </span>
